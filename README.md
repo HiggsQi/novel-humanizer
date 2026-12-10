@@ -1,10 +1,18 @@
 # Novel Humanizer (`v2.0` Pure-Literary Suite)
 
-[![Hugging Face Weights](https://img.shields.io/badge/Hugging%20Face-Weights%20%26%20GGUF-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/HiggsQi/novel-humanizer) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![Sister Project](https://img.shields.io/badge/Sister%20Project-essay--humanizer-6f42c1)](https://github.com/HiggsQi/essay-humanizer)
+<p align="left">
+  <a href="https://huggingface.co/HiggsQi/novel-humanizer"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Download%20Weights%20%26%20GGUF-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" alt="Hugging Face Weights"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=for-the-badge" alt="License: Apache-2.0"></a>
+  <a href="https://github.com/HiggsQi/essay-humanizer"><img src="https://img.shields.io/badge/Sister%20Project-essay--humanizer-6f42c1?style=for-the-badge" alt="Sister Project"></a>
+</p>
 
-> **Model Weights Hosted on Hugging Face**: Large `.gguf` and `.safetensors` checkpoints live at **[`HiggsQi/novel-humanizer`](https://huggingface.co/HiggsQi/novel-humanizer)**. This GitHub repository hosts the documentation, `Modelfile` presets, adapter configs, evaluation metrics, and CLI inference/download scripts.
+> [!IMPORTANT]
+> ### 🤗 模型权重与 GGUF 下载 / Model Weights on Hugging Face
 >
-> Quick weight download:
+> **👉 [https://huggingface.co/HiggsQi/novel-humanizer](https://huggingface.co/HiggsQi/novel-humanizer)**
+>
+> 所有 `.gguf` 离线量化版（`9B v2.0 Q4_K_M`）与 `.safetensors` LoRA 权重（`9B v2.0` / `35B-A3B v2.0` / `9B v1.0-Clean`）均托管在 Hugging Face；本 GitHub 仓库存放完整说明文档、Ollama `Modelfile`、评测数据、适配器配置与一键下载/推理脚本。
+>
 > ```bash
 > python scripts/download_weights.py --tier 9b-gguf   # or 9b-lora / 35b-lora
 > ```
