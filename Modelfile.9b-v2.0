@@ -1,0 +1,18 @@
+FROM ./novel-humanizer-9b-v2.0-Q4_K_M.gguf
+
+PARAMETER temperature 0.72
+PARAMETER top_p 0.92
+PARAMETER repeat_penalty 1.06
+PARAMETER num_ctx 6144
+PARAMETER num_predict 2400
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"
+
+TEMPLATE """【任务：中文小说整章去AI味润色】
+要求：完整保留全部剧情事件、人物设定、姓名地名、叙事视角与伏笔细节；彻底消除微表情套话、翻译腔、机械对话标签与强行升华金句，还原自然克制、节奏流畅的真人小说笔法，保持原有章节体量。
+
+### 原文：
+{{ .Prompt }}
+
+### 润色后：
+"""

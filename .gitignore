@@ -1,0 +1,18 @@
+# Model weights & large binaries (hosted on Hugging Face)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+weights/
+models/
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.env

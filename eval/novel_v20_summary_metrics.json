@@ -1,0 +1,79 @@
+{
+  "suite": "Novel Humanizer v2.0 Pure-Literary Suite",
+  "release_date": "2026-12-07",
+  "benchmark_note": "Aggregate metrics only. Zero copyrighted novel passages included.",
+  "third_party_ai_detector_disclosure": {
+    "guaranteed_100pct_human_pass": false,
+    "typical_avg_suspected_ai_pct": "~5%",
+    "rare_edge_confirmed_ai_pct": "~2% (observed in very few isolated samples)"
+  },
+  "blind_26ch_unified_scorecard": {
+    "novel_9b_v1_base": {
+      "base_model": "Qwen/Qwen3.5-9B-Base",
+      "samples": 26,
+      "mean_raw": 75.65,
+      "mean_capped": 64.21,
+      "valid_parsed_raw": 83.94,
+      "zero_gate_count": 10,
+      "better_than_draft_count": 13,
+      "mean_len_ratio": 0.938,
+      "dims": {"d1": 4.18, "d2": 4.03, "d3": 4.26, "d4": 4.24, "d5": 4.65, "d6": 3.76},
+      "hard_gates": {"N1": 4, "N2": 12, "N3": 8, "N4": 3}
+    },
+    "novel_9b_v1_clean": {
+      "base_model": "Qwen/Qwen3.5-9B-Base",
+      "samples": 26,
+      "mean_raw": 77.15,
+      "mean_capped": 71.67,
+      "valid_parsed_raw": 84.78,
+      "zero_gate_count": 17,
+      "better_than_draft_count": 18,
+      "mean_len_ratio": 0.928,
+      "dims": {"d1": 4.19, "d2": 3.92, "d3": 4.25, "d4": 4.33, "d5": 4.78, "d6": 4.06},
+      "hard_gates": {"N2": 5, "N3": 6, "N4": 1}
+    },
+    "novel_9b_v20_orpo": {
+      "base_model": "Qwen/Qwen3.5-9B-Base",
+      "samples": 26,
+      "mean_raw": 76.48,
+      "mean_capped": 67.1,
+      "valid_parsed_raw": 83.81,
+      "zero_gate_count": 14,
+      "better_than_draft_count": 18,
+      "eos_clean_stop_pct": 96.2,
+      "cliche_draft_to_out": [15, 8],
+      "mean_len_ratio": 0.959,
+      "dims": {"d1": 4.08, "d2": 3.97, "d3": 4.22, "d4": 4.31, "d5": 4.69, "d6": 3.92},
+      "hard_gates": {"N2": 6, "N3": 7, "N4": 1}
+    },
+    "novel_9b_v20_grpo": {
+      "base_model": "Qwen/Qwen3.5-9B-Base",
+      "samples": 26,
+      "mean_raw": 77.57,
+      "mean_capped": 68.41,
+      "valid_parsed_raw": 84.04,
+      "zero_gate_count": 15,
+      "better_than_draft_count": 17,
+      "eos_clean_stop_pct": 100.0,
+      "cliche_draft_to_out": [15, 6],
+      "mean_len_ratio": 0.935,
+      "dims": {"d1": 4.11, "d2": 3.95, "d3": 4.24, "d4": 4.37, "d5": 4.68, "d6": 3.92},
+      "hard_gates": {"N2": 7, "N3": 7, "N4": 2}
+    },
+    "novel_35b_v20_orpo": {
+      "base_model": "Qwen/Qwen4-35B-A3B",
+      "samples": 26,
+      "mean_raw": 77.07,
+      "mean_capped": 68.07,
+      "valid_parsed_raw": 82.19,
+      "zero_gate_count": 12,
+      "better_than_draft_count": 17,
+      "eos_clean_stop_pct": 96.2,
+      "cliche_draft_to_out": [12, 5],
+      "mean_len_ratio": 0.879,
+      "peak_zero_gate_chapters": [95.2, 94.8, 92.0, 91.4],
+      "dims": {"d1": 4.12, "d2": 3.65, "d3": 4.22, "d4": 4.28, "d5": 4.62, "d6": 3.8},
+      "hard_gates": {"N2": 4, "N3": 9, "N4": 2, "N5": 2, "N6": 1}
+    }
+  }
+}
